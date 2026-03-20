@@ -1,8 +1,10 @@
-function App() {
+import Events from './pages/Events'
+
+const App = () => {
   return (
-    <header>
-      <h1>GraphQL APIs in Prismic CMS for Complex Queries</h1>
-    </header>
+    <main>
+      <Events />
+    </main>
   )
 }
 
